@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Freefall Android AI</string>
+    <string name="accessibility_service_label">Freefall AI Screen &amp; Control</string>
+    <string name="accessibility_service_description">Membolehkan Freefall Android AI memahami struktur skrin dan melaksanakan tindakan yang anda arahkan dengan kawalan keselamatan penuh. Tidak membaca kata laluan, PIN, OTP atau aplikasi perbankan.</string>
+    <string name="tile_label">Jarvis AI</string>
+    <string name="notification_channel_jarvis">Freefall AI Assistant</string>
+    <string name="notification_channel_capture">Freefall Screen Capture</string>
+</resources>
